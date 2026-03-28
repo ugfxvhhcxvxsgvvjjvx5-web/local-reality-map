@@ -1,0 +1,1141 @@
+{
+  "version": "0.1.0",
+  "generated_at": "2026-03-28T23:24:54.664229",
+  "total": 66,
+  "status_distribution": {
+    "active": 5,
+    "idle": 6,
+    "frozen": 40,
+    "unknown": 9,
+    "archived": 6
+  },
+  "kind_distribution": {
+    "project": 25,
+    "material": 20,
+    "script": 6,
+    "tool": 14,
+    "config": 1
+  },
+  "nodes": [
+    {
+      "id": "node_001",
+      "name": "当前资格系统 V1",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\Dev\\personnal research\\personnal v1",
+      "status": "active",
+      "runnable": true,
+      "run_cmd": "cd backend && uvicorn app.main:app --reload",
+      "description": "窗口 A：判定今天谁有资格说话的系统，FastAPI + React",
+      "tags": [
+        "core",
+        "governance",
+        "window-a"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "manual",
+      "notes": "主链路：收下->判类->分庭->定态->判权->停麦->候审复核"
+    },
+    {
+      "id": "node_002",
+      "name": "本地现实地图",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\Dev\\Personnal session\\local-reality-map",
+      "status": "active",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "窗口 B：本地现实入口层，当前项目",
+      "tags": [
+        "core",
+        "window-b"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "manual",
+      "notes": "Phase 0 阶段"
+    },
+    {
+      "id": "node_003",
+      "name": "磁盘治理项目",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\local-memory-governance",
+      "status": "active",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "本地磁盘扫盘、分类、治理。产出了 3 份分类报告 + 13 份注册表",
+      "tags": [
+        "governance",
+        "disk"
+      ],
+      "links": [
+        "node_002"
+      ],
+      "last_active": "2026-03-28",
+      "source": "manual",
+      "notes": "扫盘报告是窗口 B 的重要数据来源"
+    },
+    {
+      "id": "node_004",
+      "name": "Whisper 自动转写系统",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\my_projects\\whisper_auto_transcribe",
+      "status": "idle",
+      "runnable": true,
+      "run_cmd": "python main.py",
+      "description": "拖入音频自动转写，Whisper large-v3，有 GUI",
+      "tags": [
+        "ai",
+        "transcription",
+        "tool"
+      ],
+      "links": [],
+      "last_active": "2026-02-10",
+      "source": "manual",
+      "notes": "RTX 5070 Ti 优化过，3小时以上文件稳定处理"
+    },
+    {
+      "id": "node_005",
+      "name": "每日总控台蓝图",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\Dev\\Personnal session\\personal-control-tower",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "早期的人生总控台设想，9条主线。已被窗口A+B的分离取代",
+      "tags": [
+        "planning",
+        "superseded"
+      ],
+      "links": [
+        "node_001",
+        "node_002"
+      ],
+      "last_active": "2026-03-18",
+      "source": "manual",
+      "notes": "参考价值保留，但不再作为活跃项目推进"
+    },
+    {
+      "id": "node_006",
+      "name": "Gemini 代理脚本",
+      "kind": "script",
+      "path": "C:\\Users\\Administrator\\gmn-proxy.mjs",
+      "status": "active",
+      "runnable": true,
+      "run_cmd": "node gmn-proxy.mjs",
+      "description": "Gemini API 代理，配合 start-gmn-proxy.sh/.vbs 使用",
+      "tags": [
+        "proxy",
+        "ai",
+        "infra"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "manual",
+      "notes": "HOME 根目录散落的工具脚本之一"
+    },
+    {
+      "id": "node_007",
+      "name": "Antigravity 自动接受插件",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\antigravity-auto-accept-independent",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Antigravity IDE 的自动接受扩展，CDP 方案",
+      "tags": [
+        "extension",
+        "antigravity"
+      ],
+      "links": [],
+      "last_active": "2026-03-19",
+      "source": "manual",
+      "notes": "调试过 CDP 连接问题，当前暂停"
+    },
+    {
+      "id": "node_008",
+      "name": "B站视频采集器",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\bilibili-video-absorber",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "B站视频批量采集工具，267MB",
+      "tags": [
+        "scraper",
+        "bilibili"
+      ],
+      "links": [
+        "node_009"
+      ],
+      "last_active": "2026-03-08",
+      "source": "manual",
+      "notes": ""
+    },
+    {
+      "id": "node_009",
+      "name": "B站批处理器",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\bilibili-batch-processor",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "B站批量处理配套工具",
+      "tags": [
+        "scraper",
+        "bilibili"
+      ],
+      "links": [
+        "node_008"
+      ],
+      "last_active": "2026-03-08",
+      "source": "manual",
+      "notes": ""
+    },
+    {
+      "id": "node_010",
+      "name": "OpenCode",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\opencode",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "开源编码 Agent 框架，29.7GB，含数据和配置",
+      "tags": [
+        "ai",
+        "coding",
+        "large"
+      ],
+      "links": [],
+      "last_active": "2026-03-14",
+      "source": "manual",
+      "notes": "需要单独审计内容，确认哪些是配置、哪些是缓存"
+    },
+    {
+      "id": "node_scan_001",
+      "name": "2026-03-04_baidu-netdisk-organizer",
+      "kind": "script",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-04_baidu-netdisk-organizer",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "百度网盘整理",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_002",
+      "name": "2026-03-04_batch-ingest-fix",
+      "kind": "script",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-04_batch-ingest-fix",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "批量摄入修复",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_003",
+      "name": "2026-03-04_file-clean-up",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-04_file-clean-up",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "旧清理残骸",
+      "tags": [
+        "python",
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-04",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_004",
+      "name": "2026-03-04_project-init-system",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-04_project-init-system",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "项目初始化模板",
+      "tags": [
+        "python",
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-04",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_005",
+      "name": "2026-03-04_sort-txt-mess",
+      "kind": "script",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-04_sort-txt-mess",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "文本整理",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_006",
+      "name": "2026-03-05_elden-ring-mod",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-05_elden-ring-mod",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "艾尔登法环 Mod",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_007",
+      "name": "2026-03-06_inspiration-pool-system",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-06_inspiration-pool-system",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "npm run dev",
+      "description": "灵感池系统",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-07",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_008",
+      "name": "2026-03-06_methodology-extraction",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-06_methodology-extraction",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "方法论提取",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-06",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_009",
+      "name": "2026-03-08_multi-project-manager",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-08_multi-project-manager",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "多项目管理器",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-08",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_010",
+      "name": "2026-03-08_openclaw-android-setup",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-08_openclaw-android-setup",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "OpenClaw Android 配置",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-18",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_011",
+      "name": "2026-03-08_openclaw-android-setup+",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-08_openclaw-android-setup+",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "OpenClaw Android 配置+",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-08",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_012",
+      "name": "2026-03-08_unified-project-hub",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-08_unified-project-hub",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-09",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_013",
+      "name": "2026-03-08_vault-indexing-optimization",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-08_vault-indexing-optimization",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Vault 索引优化",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-08",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_014",
+      "name": "2026-03-08_vault-indexing-speedup",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-08_vault-indexing-speedup",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Vault 索引加速",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-10",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_015",
+      "name": "2026-03-09_clash-update",
+      "kind": "script",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-09_clash-update",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Clash 更新",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-09",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_016",
+      "name": "2026-03-09_feishu-bot-permissions",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-09_feishu-bot-permissions",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "npm run dev",
+      "description": "飞书 bot 权限",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-09",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_017",
+      "name": "2026-03-09_obsidian-investigation",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-09_obsidian-investigation",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Obsidian 调查",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-18",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_018",
+      "name": "2026-03-09_openclaw-feishu-setup",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-09_openclaw-feishu-setup",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "OpenClaw 飞书配置",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_019",
+      "name": "2026-03-09_phone-pc-sync",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-09_phone-pc-sync",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "手机电脑同步",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-09",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_020",
+      "name": "2026-03-10_botdrop-part2",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-10_botdrop-part2",
+      "status": "idle",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "BotDrop 第二阶段，最近有活动",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_021",
+      "name": "2026-03-10_botdrop-part2+",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-10_botdrop-part2+",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "BotDrop 第二阶段+",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-10",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_022",
+      "name": "2026-03-11_codex-cpu-remediation",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\2026-03-11_codex-cpu-remediation",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Codex CPU 修复",
+      "tags": [
+        "one-off-task"
+      ],
+      "links": [],
+      "last_active": "2026-03-18",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_023",
+      "name": "_junction_test",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\_junction_test",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-18",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_024",
+      "name": "_tmp_vsix_diff",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\_tmp_vsix_diff",
+      "status": "archived",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "VSIX 对比，归档候选",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-02-12",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_025",
+      "name": "acceptance-test",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\acceptance-test",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "验收测试",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "scan",
+      "notes": "completeness_score=1"
+    },
+    {
+      "id": "node_scan_026",
+      "name": "After",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\After",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "归档后续，待判",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-19",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_027",
+      "name": "agnet_consult",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\agnet_consult",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python main.py",
+      "description": "Agent 咨询部署",
+      "tags": [
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-01-27",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_028",
+      "name": "auto-accept-clean",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\auto-accept-clean",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "npm run dev",
+      "description": "自动接受插件清理版",
+      "tags": [
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=1"
+    },
+    {
+      "id": "node_scan_029",
+      "name": "batch-ingest-v2",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\batch-ingest-v2",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "批量摄入 v2",
+      "tags": [
+        "git",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_030",
+      "name": "bookmark-is-learned",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\bookmark-is-learned",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "书签学习工具",
+      "tags": [
+        "git",
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-03-01",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_031",
+      "name": "chat-screenshot-extractor",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\chat-screenshot-extractor",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python -m <module>",
+      "description": "聊天截图提取",
+      "tags": [
+        "git",
+        "python",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_032",
+      "name": "Dev",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\Dev",
+      "status": "active",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "正式项目区",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-19",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_033",
+      "name": "dev-workspace",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\dev-workspace",
+      "status": "archived",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "AgentTeam 旧布局",
+      "tags": [
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-02-12",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_034",
+      "name": "disk-governance-2026-03-04",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\disk-governance-2026-03-04",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "旧磁盘整理",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-04",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_035",
+      "name": "docs",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\docs",
+      "status": "idle",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "文档集",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_036",
+      "name": "doudizhu-ai",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\doudizhu-ai",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python -m <module>",
+      "description": "斗地主 AI（可能重叠）",
+      "tags": [
+        "git",
+        "python",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_037",
+      "name": "happy-ddz",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\happy-ddz",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "斗地主 AI",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_038",
+      "name": "healthcheck-config",
+      "kind": "config",
+      "path": "D:\\AgentTeam-Workspace\\healthcheck-config",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "健康检查配置，待判",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-01",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_039",
+      "name": "learn-coding",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\learn-coding",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "学习编码，待判",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_040",
+      "name": "local-mem",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\local-mem",
+      "status": "archived",
+      "runnable": true,
+      "run_cmd": "python -m <module>",
+      "description": "旧记忆系统，归档候选",
+      "tags": [
+        "git",
+        "python",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-03-28",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_041",
+      "name": "local-mem-v2",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\local-mem-v2",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python -m <module>",
+      "description": "旧记忆系统 v2",
+      "tags": [
+        "python",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-02-20",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_042",
+      "name": "logs",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\logs",
+      "status": "idle",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "日志",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-09",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_043",
+      "name": "maestro",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\maestro",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Maestro，待判",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_044",
+      "name": "my-product-txt",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\my-product-txt",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "产品文本，待判",
+      "tags": [
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-03-01",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_045",
+      "name": "my_projects",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\my_projects",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python main.py",
+      "description": "含 Whisper 等，需审计",
+      "tags": [
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-01-19",
+      "source": "scan",
+      "notes": "completeness_score=1"
+    },
+    {
+      "id": "node_scan_046",
+      "name": "new",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\new",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "命名模糊，待判",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-12",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_047",
+      "name": "new idea",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\new idea",
+      "status": "idle",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "项目孵化集合，最近有活动",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-25",
+      "source": "scan",
+      "notes": "completeness_score=N/A"
+    },
+    {
+      "id": "node_scan_048",
+      "name": "obsidian-sync-stabilization-20260304",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\obsidian-sync-stabilization-20260304",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "Obsidian 同步稳定化",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-04",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    },
+    {
+      "id": "node_scan_049",
+      "name": "playground",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\playground",
+      "status": "idle",
+      "runnable": true,
+      "run_cmd": "python main.py",
+      "description": "实验场",
+      "tags": [
+        "python"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=1"
+    },
+    {
+      "id": "node_scan_050",
+      "name": "project-scripts",
+      "kind": "script",
+      "path": "D:\\AgentTeam-Workspace\\project-scripts",
+      "status": "unknown",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "项目脚本，待判",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-02-17",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_051",
+      "name": "release-workspace",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\release-workspace",
+      "status": "archived",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "AgentTeam 旧布局",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-02-12",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_052",
+      "name": "trans-recovery-project",
+      "kind": "project",
+      "path": "D:\\AgentTeam-Workspace\\trans-recovery-project",
+      "status": "frozen",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "翻译恢复项目",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-03-04",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_053",
+      "name": "vsix_extract_1",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\vsix_extract_1",
+      "status": "archived",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "VSIX 解压",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-02-11",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_054",
+      "name": "vsix_extract_2",
+      "kind": "material",
+      "path": "D:\\AgentTeam-Workspace\\vsix_extract_2",
+      "status": "archived",
+      "runnable": false,
+      "run_cmd": "",
+      "description": "VSIX 解压",
+      "tags": [],
+      "links": [],
+      "last_active": "2026-02-11",
+      "source": "scan",
+      "notes": "completeness_score=0"
+    },
+    {
+      "id": "node_scan_055",
+      "name": "wechat-article-absorber",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\wechat-article-absorber",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python -m <module>",
+      "description": "微信文章采集器",
+      "tags": [
+        "git",
+        "python",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=3"
+    },
+    {
+      "id": "node_scan_056",
+      "name": "zhihu-scraper",
+      "kind": "tool",
+      "path": "D:\\AgentTeam-Workspace\\zhihu-scraper",
+      "status": "frozen",
+      "runnable": true,
+      "run_cmd": "python main.py",
+      "description": "知乎采集器",
+      "tags": [
+        "git",
+        "python",
+        "tested"
+      ],
+      "links": [],
+      "last_active": "2026-03-05",
+      "source": "scan",
+      "notes": "completeness_score=2"
+    }
+  ]
+}
